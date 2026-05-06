@@ -49,7 +49,7 @@ t2 = Thread.new {
     end
 
     NPC.do(:info)
-    NPC.do(:move)
+    NPC.do(:think)
 
     sleep(0.2)
   end
